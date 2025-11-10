@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestra Boda - Estefanía y Juan Antonio</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #fdf8f6;
+      background-image: radial-gradient(circle at top left, #fff8f5 0%, #fdeee9 100%);
+      font-family: 'Playfair Display', serif;
+      color: #5a4634;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .invitacion {
+      background: #fffaf8;
+      border: 2px solid #e2c7a6;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+      border-radius: 24px;
+      width: 90%;
+      max-width: 380px;
+      padding: 25px;
+      position: relative;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    /* Adornos florales estilo istmeño */
+    .invitacion::before, .invitacion::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      background-repeat: no-repeat;
+      background-size: contain;
+      opacity: 0.45;
+      z-index: 0;
+    }
+
+    .invitacion::before {
+      top: -15px;
+      left: -10px;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/9c/Isthmus_floral_corner_top_left.png');
+    }
+
+    .invitacion::after {
+      bottom: -15px;
+      right: -10px;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/7c/Isthmus_floral_corner_bottom_right.png');
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.6em;
+      color: #c27b7f;
+      margin: 15px 0 5px;
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      color: #b38758;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 10px 0 5px;
+      font-size: 1.1em;
+      position: relative;
+      z-index: 1;
+    }
+
+    p {
+      font-size: 0.95em;
+      line-height: 1.5;
+      margin: 8px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .intro {
+      font-style: italic;
+      color: #806c5b;
+      margin-top: 10px;
+      font-size: 0.9em;
+    }
+
+    .padres h3 {
+      font-size: 1em;
+      margin: 15px 0 5px;
+      color: #805b46;
+      font-weight: 600;
+    }
+
+    .detalle-evento {
+      margin-top: 20px;
+      border: 1px dashed #e0c3a0;
+      border-radius: 12px;
+      background: #fff7f3;
+      padding: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .mes {
+      font-size: 1em;
+      text-transform: uppercase;
+      color: #9c6b5b;
+      letter-spacing: 1px;
+      margin-top: 10px;
+    }
+
+    .fecha {
+      font-size: 2em;
+      color: #b45a64;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .hora {
+      font-size: 1.2em;
+      margin: 8px 0;
+      color: #6d4b3e;
+      font-weight: 600;
+    }
+
+    .direccion a {
+      color: #a24b55;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 5px;
+      transition: color 0.3s ease;
+    }
+
+    .direccion a:hover {
+      color: #d36b75;
+      text-decoration: underline;
+    }
+
+    .musica {
+      margin-top: 20px;
+    }
+
+    .banda {
+      font-weight: bold;
+      color: #7b4e42;
+      font-size: 1em;
+    }
+
+    @media (max-width: 480px) {
+      .invitacion {
+        width: 95%;
+        padding: 18px;
+        aspect-ratio: auto;
+      }
+
+      h1 {
+        font-size: 2.2em;
+      }
+
+      .fecha {
+        font-size: 1.7em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="invitacion">
+
+    <p class="intro">
+      "La historia comienza cuando dos personas que no soñaban conocerse,
+      terminan encontrándose en el lugar menos esperado, pero en el momento indicado."
+    </p>
+
+    <p>Tenemos el honor de invitarlos a la<br>celebración de nuestro matrimonio.</p>
+
+    <h2>Nuestra Boda</h2>
+    <h1>Juan Antonio<br>Estefanía</h1>
+
+    <div class="padres">
+      <h3>Padres del novio</h3>
+      <p>Sr. Misael Joaquín Gómez Pelaez<br>Sra. Virginia Yolanda Alonso Rodríguez</p>
+
+      <h3>Padres de la novia</h3>
+      <p>Sr. Juan Pérez Ruiz<br>Sra. Beatriz Carrasco Díaz</p>
+
+      <h3>Con el acompañamiento de nuestros abuelos</h3>
+      <p>Sr. Alberto Pérez García<br>Sra. Antonia Ruíz Matus</p>
+    </div>
+
+    <div class="detalle-evento">
+      <p>Tu presencia es el mejor regalo y acompáñanos a celebrar este mágico momento, que se llevará a cabo el día:</p>
+      <div class="mes">LUNES</div>
+      <div class="fecha">22 DICIEMBRE</div>
+      <div class="hora">3:00 pm</div>
+      <div class="direccion">
+        <a href="https://www.google.com.mx/maps/place/5+de+Mayo+12-4ta,+4ta,+70175+San+Francisco+Ixhuat%C3%A1n,+Oax./@16.3528314,-94.4793471,3a,83y,283.05h,75.65t/data=!3m7!1e1!3m5!1sFw5_YnUgT5NPvbon5xi6Vw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D14.345711556123092%26panoid%3DFw5_YnUgT5NPvbon5xi6Vw%26yaw%3D283.0481742591206!7i13312!8i6656!4m9!1m2!2m1!1sEn+calle+5+de+mayo+%2312,+4ta+Secci%C3%B3n+San+Francisco,+Ixhuat%C3%A1n,+Oaxaca.!3m5!1s0x8595292cb0fd3ae5:0x4ed8b6e3870a2483!8m2!3d16.3529089!4d-94.4795008!15sCkZFbiBjYWxsZSA1IGRlIG1heW8gIzEyLCA0dGEgU2VjY2nDs24gU2FuIEZyYW5jaXNjbywgSXhodWF0w6FuLCBPYXhhY2EukgEQY29tcG91bmRfc2VjdGlvbuABAA?hl=es&entry=ttu&g_ep=EgoyMDI1MTEwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+          📍 Calle 5 de mayo #12, 4ta Sección San Francisco, Ixhuatán, Oaxaca.
+        </a>
+      </div>
+    </div>
+
+    <div class="musica">
+      <h2>Armonizará</h2>
+      <p class="banda">Adolescente y Fulvio Cruz</p>
+    </div>
+
+  </div>
+</body>
+</html>
